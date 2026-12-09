@@ -2,7 +2,7 @@
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
 	"name": "cover3d/book",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"title": "3D Book Cover",
 	"category": "media",
 	"description": "A 3D book cover animated on hover.",
