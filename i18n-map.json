@@ -1,0 +1,4 @@
+{
+	"src/book/edit.js": "build/book/index.js",
+	"src/book/index.js": "build/book/index.js"
+}

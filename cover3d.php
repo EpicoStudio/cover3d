@@ -11,10 +11,10 @@
  * Plugin Name:       Cover3D
  * Plugin URI:        https://github.com/EpicoStudio/cover3d
  * Description:       A block that displays a 3D book cover, animated when you mouse over it.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.1
  * Requires PHP:      7.4
- * Tested up to:      6.9
+ * Tested up to:      7.2
  * Author:            Márcio Duarte
  * Author URI:        https://epico.studio
  * License:           GPL v2 or later
@@ -37,8 +37,9 @@ if ( ! defined( 'COVER3D_PATH' ) ) {
 /**
  * Registers the Cover3D block using the block.json metadata.
  *
- * Uses wp_register_block_types_from_metadata_collection() for WordPress 6.7+
- * with fallback to wp_register_block_metadata_collection() for older versions.
+ * Uses wp_register_block_types_from_metadata_collection() on WordPress 6.8+,
+ * wp_register_block_metadata_collection() on WordPress 6.7, and plain
+ * register_block_type() calls on WordPress 6.1-6.6.
  *
  * @link https://developer.wordpress.org/reference/functions/register_block_type/
  * @link https://developer.wordpress.org/reference/functions/wp_register_block_metadata_collection/
@@ -52,11 +53,11 @@ function cover3d_register_block() {
 		return;
 	}
 
-	// WordPress 6.7+ has the most efficient registration method.
+	// WordPress 6.8+ has the most efficient registration method.
 	if ( function_exists( 'wp_register_block_types_from_metadata_collection' ) ) {
 		wp_register_block_types_from_metadata_collection( COVER3D_PATH . '/build', COVER3D_PATH . '/build/blocks-manifest.php' );
 	} else {
-		// Fallback for WordPress 6.4-6.6.
+		// Fallback for WordPress 6.1-6.7 (metadata collection is available since 6.7).
 		if ( function_exists( 'wp_register_block_metadata_collection' ) ) {
 			wp_register_block_metadata_collection( COVER3D_PATH . '/build', COVER3D_PATH . '/build/blocks-manifest.php' );
 		}

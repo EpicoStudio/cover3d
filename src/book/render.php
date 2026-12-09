@@ -6,7 +6,7 @@
  * that would trigger WordPress coding standards warnings.
  *
  * @package Cover3D
- * @version 1.0.0
+ * @version 1.0.1
  *
  * @var array    $attributes Block attributes.
  * @var string   $content    Block default content.
@@ -75,7 +75,7 @@ if ( ! function_exists( 'cover3d_render_book_block' ) ) {
 
 	// Set the color styles based on user choice.
 	$cover3d_color_styles = sprintf(
-		'#%1$s .book-cover-image > picture, #%1$s .book-cover-image .book-backcover { color: %2$s; background-color: %3$s; } img.book-cover-notfound::before { background-color: %3$s; } img.book-cover-notfound::after { color: %2$s; }',
+		'#%1$s .book-cover-image > picture, #%1$s .book-cover-image .book-backcover { color: %2$s; background-color: %3$s; } #%1$s img.book-cover-notfound::before { background-color: %3$s; } #%1$s img.book-cover-notfound::after { color: %2$s; }',
 		esc_attr( $cover3d_block_id ),
 		esc_attr( $cover3d_back_cover_color ),
 		esc_attr( $cover3d_back_cover_bkg )
@@ -119,14 +119,17 @@ if ( ! function_exists( 'cover3d_render_book_block' ) ) {
 	}
 
 	// Get performance attributes for usage inside the <img> tag.
-	$cover3d_loading_attrs = wp_get_loading_optimization_attributes(
-		'img',
-		array(
-			'width'  => $cover3d_medium_size_width,
-			'height' => $cover3d_medium_size_height,
-		),
-		'template_part_header'
-	);
+	// wp_get_loading_optimization_attributes() only exists in WordPress 6.3+.
+	$cover3d_loading_attrs = function_exists( 'wp_get_loading_optimization_attributes' )
+		? wp_get_loading_optimization_attributes(
+			'img',
+			array(
+				'width'  => $cover3d_medium_size_width,
+				'height' => $cover3d_medium_size_height,
+			),
+			'template_part_header'
+		)
+		: array( 'decoding' => 'async' );
 
 	// Link attributes.
 	$cover3d_link_url      = $cover3d_book_link['url'] ?? '';
