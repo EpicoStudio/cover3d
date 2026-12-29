@@ -11,12 +11,12 @@
  * Plugin Name:       Cover3D
  * Plugin URI:        https://github.com/EpicoStudio/cover3d
  * Description:       A block that displays a 3D book cover, animated when you mouse over it.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.1
  * Requires PHP:      7.4
  * Tested up to:      7.2
  * Author:            Márcio Duarte
- * Author URI:        https://epico.studio
+ * Author URI:        https://epico.site
  * License:           GPL v2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       cover3d

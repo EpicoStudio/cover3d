@@ -39,8 +39,8 @@ msgstr "Márcio Duarte"
 
 #. Author URI of the plugin
 #: cover3d.php
-msgid "https://epico.studio"
-msgstr "https://epico.studio"
+msgid "https://epico.site"
+msgstr "https://epico.site"
 
 #: src/book/render.php:47
 #: src/book/edit.js:243

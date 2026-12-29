@@ -4,7 +4,7 @@ Tags:              cover, 3d, book cover, lead magnet, block
 Tested up to:      7.2
 Requires at least: 6.1
 Requires PHP:      7.4
-Stable tag:        1.0.1
+Stable tag:        1.0.2
 License:           GPL 2.0 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Donate link:       https://ubr.link/donate-wp
@@ -68,7 +68,7 @@ Feel free to ask questions, request new features or report bugs.
 You can also follow the development of the plugin in the official Épico Studio [GitHub repository](https://github.com/EpicoStudio/cover3d), where you can see the complete code.
 
 = How can I support the development of the Cover3D plugin? =
-You can help with a [donation](https://ubr.link/donate-wp), by [visiting our website](https://epico.studio) or publishing a [positive review](https://wordpress.org/support/plugin/cover3d/reviews/#new-post), if you find it useful.
+You can help with a [donation](https://ubr.link/donate-wp), by [visiting our website](https://epico.site) or publishing a [positive review](https://wordpress.org/support/plugin/cover3d/reviews/#new-post), if you find it useful.
 
 == Screenshots ==
 
@@ -77,6 +77,9 @@ You can help with a [donation](https://ubr.link/donate-wp), by [visiting our web
 3. Block settings: you can add an image, choose the cover size, set colors and add an optional link.
 
 == Changelog ==
+
+= 1.0.2 =
+* Updated the author and website address to epico.site.
 
 = 1.0.1 =
 * Tested up to WordPress 7.2.
