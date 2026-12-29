@@ -6,7 +6,7 @@
  * that would trigger WordPress coding standards warnings.
  *
  * @package Cover3D
- * @version 1.0.1
+ * @version 1.0.2
  *
  * @var array    $attributes Block attributes.
  * @var string   $content    Block default content.

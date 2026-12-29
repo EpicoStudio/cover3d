@@ -36,7 +36,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: cover3d.php
-msgid "https://epico.studio"
+msgid "https://epico.site"
 msgstr ""
 
 #: src/book/render.php:47
